@@ -39,6 +39,9 @@ sq.save('build/app_icon.ico', format='ICO', sizes=[(256, 256), (128, 128), (64, 
   --add-data "assets\sleepy.png;assets" `
   --add-data "assets\stretch.png;assets" `
   --add-data "assets\drag.png;assets" `
+  --add-data "assets\peek.png;assets" `
+  --add-data "assets\peek_bottom.png;assets" `
+  --add-data "assets\peek_top.png;assets" `
   --exclude-module PySide6.QtWebEngine `
   --exclude-module PySide6.QtWebEngineCore `
   --exclude-module PySide6.QtWebEngineWidgets `
