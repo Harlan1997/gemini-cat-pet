@@ -17,12 +17,14 @@ CONFIG_PATH = APP_DIR / "config.json"
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "pet_height": 300,
+    "scale_mode": "eyeSpan",
     "always_on_top": True,
     "auto_pose": True,
     "hide_on_fullscreen": True,
     "activity_aware": True,
     "pos_x": None,
     "pos_y": None,
+    "dock_edge": None,
     "reminders": {
         "lunch_enabled": True,
         "lunch_time": "12:00",
